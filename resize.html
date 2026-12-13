@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resize image to 20 KB, 50 KB, 100 KB online, free | ChotaKB</title>
+<meta name="description" content="Free online image resizer in KB. Reduce a photo or signature to 10, 20, 50 or 100 KB as JPG, with pixels if you need them. Runs in your browser; nothing is uploaded.">
+<link rel="canonical" href="https://pranaypr6.github.io/ChotaKB/resize.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pranaypr6.github.io/ChotaKB/resize.html">
+<meta property="og:title" content="Resize image to 20 KB, 50 KB, 100 KB online, free">
+<meta property="og:description" content="Reduce a photo or signature to the KB your form asks for. Runs in your browser; nothing is uploaded.">
+<meta property="og:image" content="https://pranaypr6.github.io/ChotaKB/assets/og.png">
+<meta name="theme-color" content="#3B34F0">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" href="assets/bricolage.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ChotaKB online image resizer in KB","url":"https://pranaypr6.github.io/ChotaKB/resize.html","applicationCategory":"MultimediaApplication","operatingSystem":"Any","browserRequirements":"A modern browser with JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"description":"Reduce a photo or signature to a chosen size in KB as a JPG file. Works in the browser without uploading the picture."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is my picture uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. The picture is resized inside your browser on your own phone or computer. It is not sent to any server."}},{"@type":"Question","name":"How do I resize a photo to 20 KB?","acceptedAnswer":{"@type":"Answer","text":"Choose the photo, tap 20 KB, then tap Resize. If your form also gives pixels, type the width and height first. Download the JPG when the size is shown."}},{"@type":"Question","name":"The form wants 20 to 50 KB. What do I type?","acceptedAnswer":{"@type":"Answer","text":"Type 50 as the maximum and 20 as the minimum. The tool aims just under the maximum, and if the picture comes out too small it fills the file up to the minimum."}}]}</script>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="./">Chota<span class="kb">KB</span></a>
+  <nav><a href="./">Home</a><a href="sizes.html">Sizes</a><a href="resize.html" aria-current="page">Free tool</a><a href="about.html">About</a></nav>
+</div></header>
+
+<main class="wrap page"><div class="sheet">
+<h1>Resize image in KB</h1>
+<p class="date">Free. Runs in your browser. Your picture is not uploaded.</p>
+
+<div class="tool">
+  <div><label for="f">1. Choose a photo or signature</label><input id="f" type="file" accept="image/*"></div>
+  <div>
+    <label>2. Size the form asks for</label>
+    <div class="quick" id="quick"><button type="button" data-k="10">10 KB</button><button type="button" data-k="20">20 KB</button><button type="button" data-k="30">30 KB</button><button type="button" data-k="50">50 KB</button><button type="button" data-k="100">100 KB</button><button type="button" data-k="200">200 KB</button></div>
+  </div>
+  <div class="row">
+    <div><label for="max">Maximum KB</label><input id="max" type="number" min="2" max="5000" value="50" inputmode="numeric"></div>
+    <div><label for="min">Minimum KB (if any)</label><input id="min" type="number" min="0" max="5000" placeholder="e.g. 20" inputmode="numeric"></div>
+    <div></div>
+    <div><label for="w">Width in pixels (if any)</label><input id="w" type="number" min="16" max="6000" placeholder="e.g. 200" inputmode="numeric"></div>
+    <div><label for="h">Height in pixels (if any)</label><input id="h" type="number" min="16" max="6000" placeholder="e.g. 230" inputmode="numeric"></div>
+  </div>
+  <button class="go" id="go" type="button" disabled>3. Resize</button>
+  <div class="result" id="res" aria-live="polite"></div>
+</div>
+
+<p class="note">If you give both width and height, the picture is cropped from the centre to that shape. Leave them empty to keep the shape of your picture. The file you get is a JPG.</p>
+
+<h2>Need the exact rules of your form?</h2>
+<p>This page does the basic job. The <b>ChotaKB Android app</b> has 55 forms ready (SSC, IBPS, SBI, RRB, UPSC, NEET, JEE, PAN, passport and more), sets the DPI, moves the crop with a face guide, cleans a signature photographed on paper, and prints name and date on the photo. It is coming soon on Google Play. See <a href="sizes.html">every form's size in one table</a>.</p>
+
+<h2>Questions</h2>
+<details><summary>Is my picture uploaded?</summary><p>No. The picture is resized inside your browser on your own phone or computer. It is not sent to any server.</p></details>
+<details><summary>How do I resize a photo to 20 KB?</summary><p>Choose the photo, tap 20 KB, then tap Resize. If your form also gives pixels, type the width and height first. Download the JPG when the size is shown.</p></details>
+<details><summary>The form wants 20 to 50 KB. What do I type?</summary><p>Type 50 as the maximum and 20 as the minimum. The tool aims just under the maximum, and if the picture comes out too small it fills the file up to the minimum.</p></details>
+<details><summary>Why does the result look soft?</summary><p>A very small size in KB leaves little room for detail. If your form gives pixels, type them: a picture with fewer pixels stays sharper at the same KB.</p></details>
+</div></main>
+
+<footer><div class="wrap">
+  <div class="foot">
+    <a class="brand" href="./">Chota<span class="kb">KB</span></a>
+    <nav><a href="./">Home</a><a href="sizes.html">Sizes</a><a href="resize.html">Free tool</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
+  </div>
+  <p>ChotaKB is an independent app. It is not connected to, or endorsed by, any government body, exam board or bank. Sizes come from public notices and can change, so always confirm with your own notification.</p>
+</div></footer>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var img = null, name = "photo", lastUrl = null;
+
+  $("quick").addEventListener("click", function (e) {
+    var k = e.target.getAttribute && e.target.getAttribute("data-k");
+    if (k) { $("max").value = k; $("min").value = ""; }
+  });
+
+  $("f").addEventListener("change", function () {
+    var file = this.files && this.files[0];
+    $("go").disabled = true; img = null;
+    if (!file) return;
+    name = (file.name || "photo").replace(/\.[^.]+$/, "").replace(/[^\w-]+/g, "_").slice(0, 40) || "photo";
+    var url = URL.createObjectURL(file), im = new Image();
+    im.onload = function () { img = im; $("go").disabled = false; show("Picture loaded: " + im.naturalWidth + " × " + im.naturalHeight + " pixels, " + kbText(file.size) + "."); };
+    im.onerror = function () { show('<span class="warn">This file could not be opened as a picture. Try a JPG or PNG.</span>'); };
+    im.src = url;
+  });
+
+  function kbText(bytes) { var k = bytes / 1024; return (k >= 100 ? Math.round(k) : k.toFixed(1)) + " KB"; }
+  function show(h) { var r = $("res"); r.innerHTML = h; r.className = "result on"; }
+
+  function draw(w, h, wantW, wantH) {
+    var c = document.createElement("canvas"); c.width = w; c.height = h;
+    var x = c.getContext("2d");
+    x.fillStyle = "#fff"; x.fillRect(0, 0, w, h);
+    x.imageSmoothingQuality = "high";
+    var sw = img.naturalWidth, sh = img.naturalHeight, sx = 0, sy = 0;
+    if (wantW && wantH) {                       // centre crop to the asked shape
+      var r = wantW / wantH;
+      if (sw / sh > r) { var nw = sh * r; sx = (sw - nw) / 2; sw = nw; } else { var nh = sw / r; sy = (sh - nh) / 2; sh = nh; }
+    }
+    x.drawImage(img, sx, sy, sw, sh, 0, 0, w, h);
+    return c;
+  }
+  function blobOf(c, q) { return new Promise(function (ok) { c.toBlob(ok, "image/jpeg", q); }); }
+
+  async function fit(c, maxBytes) {             // best quality that stays under the limit
+    var top = await blobOf(c, 0.95);
+    if (top.size <= maxBytes) return top;
+    var lo = 0.2, hi = 0.95, best = null;
+    for (var i = 0; i < 8; i++) {
+      var q = (lo + hi) / 2, b = await blobOf(c, q);
+      if (b.size <= maxBytes) { best = b; lo = q; } else { hi = q; }
+    }
+    return best;
+  }
+
+  // Brings a too-small JPG up to the form's minimum by adding comment blocks, which every JPG reader skips.
+  async function pad(blob, wantBytes) {
+    var src = new Uint8Array(await blob.arrayBuffer()), need = wantBytes - src.length, parts = [src.subarray(0, 2)];
+    while (need > 4) {
+      var n = Math.min(need - 4, 65000), seg = new Uint8Array(n + 4);
+      seg[0] = 0xFF; seg[1] = 0xFE; seg[2] = (n + 2) >> 8; seg[3] = (n + 2) & 255;
+      for (var i = 4; i < seg.length; i++) seg[i] = 0x20;
+      parts.push(seg); need -= seg.length;
+    }
+    parts.push(src.subarray(2));
+    return new Blob(parts, { type: "image/jpeg" });
+  }
+
+  $("go").addEventListener("click", async function () {
+    if (!img) return;
+    var maxKb = parseFloat($("max").value), minKb = parseFloat($("min").value) || 0;
+    var W = parseInt($("w").value, 10) || 0, H = parseInt($("h").value, 10) || 0;
+    if (!(maxKb >= 2)) { show('<span class="warn">Type the maximum size in KB (2 or more).</span>'); return; }
+    if (minKb && minKb >= maxKb) { show('<span class="warn">The minimum KB must be smaller than the maximum.</span>'); return; }
+    $("go").disabled = true; show("Working…");
+    try {
+      var maxBytes = Math.floor(maxKb * 1024) - 64, fixed = W > 0 || H > 0;
+      var ratio = img.naturalWidth / img.naturalHeight, w, h;
+      if (W && H) { w = W; h = H; }
+      else if (W) { w = W; h = Math.round(W / ratio); }
+      else if (H) { h = H; w = Math.round(H * ratio); }
+      else { var s = Math.min(1, 2000 / Math.max(img.naturalWidth, img.naturalHeight)); w = Math.round(img.naturalWidth * s); h = Math.round(img.naturalHeight * s); }
+      var blob = null, tries = 0;
+      while (tries++ < 40) {
+        blob = await fit(draw(w, h, W, H), maxBytes);
+        if (blob || fixed) break;
+        w = Math.round(w * 0.85); h = Math.round(h * 0.85);
+        if (w < 40 || h < 40) break;
+      }
+      if (!blob) {
+        show('<span class="warn">This picture cannot get under ' + maxKb + ' KB at ' + w + ' × ' + h + ' pixels. ' + (fixed ? 'Use smaller pixels or a larger KB.' : 'Try a larger KB.') + '</span>');
+        return;
+      }
+      var file;
+      if (minKb && blob.size < minKb * 1024) blob = await pad(blob, Math.min(Math.ceil(minKb * 1024) + 600, maxBytes));
+      if (lastUrl) URL.revokeObjectURL(lastUrl);
+      lastUrl = URL.createObjectURL(blob);
+      file = name + "_" + Math.round(blob.size / 1024) + "kb.jpg";
+      var low = minKb && blob.size < minKb * 1024;
+      show('<div class="big">' + kbText(blob.size) + '</div><div>' + w + ' × ' + h + ' pixels · JPG</div>' +
+        (low ? '<p class="warn">This is below your minimum of ' + minKb + ' KB. Use more pixels or a larger maximum.</p>' : '') +
+        '<img alt="Resized picture" src="' + lastUrl + '"><p><a class="btn" download="' + file + '" href="' + lastUrl + '">Download JPG</a></p>');
+    } catch (e) {
+      show('<span class="warn">Something went wrong while resizing. Try a smaller picture.</span>');
+    } finally { $("go").disabled = false; }
+  });
+})();
+</script>
+</body>
+</html>

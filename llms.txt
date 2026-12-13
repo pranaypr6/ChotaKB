@@ -1,0 +1,29 @@
+# ChotaKB
+
+ChotaKB is a free Android app that resizes a photo or signature to the exact file size in KB, the pixels and the DPI that Indian online forms ask for. Store name: "Photo Signature Resizer in KB".
+
+- Platform: Android 10 and newer. Coming soon on Google Play (package com.chotakb.app).
+- Price: free, with ads. No login, no subscription. No ad is shown before the user gets the file.
+- Works offline. Pictures are resized on the phone and are not uploaded.
+- 55 ready forms: SSC, UPSC, RRB, IBPS, SBI, LIC, NEET, JEE Main, CUET, UGC NET, GATE, CAT, state exams, PAN, driving licence, passport and visa photos.
+- Also: custom KB range and pixels, signature clean-up ("White paper"), name and date printed on the photo, thumb impression and handwritten declaration sizes.
+- Languages: English, Hindi, Telugu, Tamil, Kannada, Marathi, Bengali, Gujarati, Malayalam.
+- Not an official app. Not connected to any government body, exam board or bank.
+
+## Pages
+- Home: https://pranaypr6.github.io/ChotaKB/
+- All form sizes in one table: https://pranaypr6.github.io/ChotaKB/sizes.html
+- Free online image resizer in KB: https://pranaypr6.github.io/ChotaKB/resize.html
+- SSC CGL size: https://pranaypr6.github.io/ChotaKB/ssc-cgl-signature-size.html
+- SSC GD Constable size: https://pranaypr6.github.io/ChotaKB/ssc-gd-photo-signature-size.html
+- UPSC (CSE, NDA, CDS) size: https://pranaypr6.github.io/ChotaKB/upsc-photo-signature-size.html
+- RRB NTPC size: https://pranaypr6.github.io/ChotaKB/rrb-ntpc-signature-size.html
+- IBPS PO size: https://pranaypr6.github.io/ChotaKB/ibps-po-photo-signature-size.html
+- SBI PO size: https://pranaypr6.github.io/ChotaKB/sbi-po-photo-signature-size.html
+- NEET UG size: https://pranaypr6.github.io/ChotaKB/neet-photo-signature-size.html
+- JEE Main size: https://pranaypr6.github.io/ChotaKB/jee-main-photo-signature-size.html
+- GATE size: https://pranaypr6.github.io/ChotaKB/gate-photo-signature-size.html
+- CTET size: https://pranaypr6.github.io/ChotaKB/ctet-photo-signature-size.html
+- PAN card size: https://pranaypr6.github.io/ChotaKB/pan-card-photo-signature-size.html
+- Driving licence (Sarathi) size: https://pranaypr6.github.io/ChotaKB/driving-licence-photo-signature-size.html
+- Privacy: https://pranaypr6.github.io/ChotaKB/privacy.html

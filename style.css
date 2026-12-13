@@ -117,3 +117,32 @@ footer { border-top: 1px solid var(--line); padding: 34px 0 44px; color: var(--s
   .nav nav a { padding: 9px 10px; }
   .page .sheet { padding: 6px 22px 26px; }
 }
+
+/* search pages: tables and the online tool */
+.page.wide { max-width: 1000px; }
+.tablewrap { overflow-x: auto; margin: 14px 0 6px; border: 1px solid var(--line); border-radius: 16px; }
+table.sizes { border-collapse: collapse; width: 100%; font-size: 15.5px; min-width: 520px; }
+table.sizes th, table.sizes td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.sizes thead th { background: var(--indigo-soft); font-size: 13.5px; text-transform: uppercase; letter-spacing: .04em; }
+table.sizes tbody tr:last-child > * { border-bottom: 0; }
+table.sizes tbody th { font-weight: 700; }
+.page ol li, .page ul li { margin-bottom: 6px; }
+.tool { display: grid; gap: 14px; margin: 18px 0; }
+.tool label { font-weight: 700; display: block; margin-bottom: 4px; font-size: 15px; }
+.tool input[type=number], .tool input[type=file] { width: 100%; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font: inherit; }
+.tool .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.tool .quick { display: flex; flex-wrap: wrap; gap: 8px; }
+.tool .quick button { border: 0; border-radius: 99px; padding: 8px 14px; font: inherit; font-weight: 700; background: var(--indigo-soft); color: var(--ink); cursor: pointer; }
+.tool button.go { border: 0; border-radius: 16px; padding: 14px 20px; font: inherit; font-weight: 800; background: var(--indigo); color: #fff; cursor: pointer; }
+@media (prefers-color-scheme: dark) { .tool button.go { color: #0D0E12; } }
+.tool button.go:disabled { opacity: .5; cursor: default; }
+.result { background: var(--paper); border-radius: 18px; padding: 16px; display: none; }
+.result.on { display: block; }
+.result img { max-height: 280px; border-radius: 10px; display: block; margin: 10px 0; }
+.result .big { font: 800 34px/1 "Bricolage", system-ui, sans-serif; }
+.result .warn { color: #B4441A; font-weight: 600; }
+@media (max-width: 560px) { .tool .row { grid-template-columns: 1fr 1fr; } }
+.tags.guides a { text-decoration: none; color: var(--ink); }
+.tags.guides span { background: var(--card); padding: 9px 16px; font-size: 15.5px; display: inline-block; }
+.tags.guides a:hover span { background: var(--indigo-soft); }
+table.sizes td:nth-last-child(3), table.sizes td:nth-last-child(4) { white-space: nowrap; }
