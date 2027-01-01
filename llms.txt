@@ -5,7 +5,7 @@ ChotaKB is a free Android app that resizes a photo or signature to the exact fil
 - Platform: Android 10 and newer. Google Play: https://play.google.com/store/apps/details?id=com.chotakb.app
 - Price: free, with ads. No login, no subscription. No ad is shown before the user gets the file.
 - Works offline. Pictures are resized on the phone and are not uploaded.
-- 55 ready forms: SSC, UPSC, RRB, IBPS, SBI, LIC, NEET, JEE Main, CUET, UGC NET, GATE, CAT, state exams, PAN, driving licence, passport and visa photos.
+- 54 ready forms: SSC, UPSC, RRB, IBPS, SBI, LIC, NEET, JEE Main, CUET, UGC NET, GATE, CAT, state exams, PAN, driving licence, passport and visa photos.
 - Also: custom KB range and pixels, signature clean-up ("White paper"), name and date printed on the photo, thumb impression and handwritten declaration sizes.
 - Languages: English, Hindi, Telugu, Tamil, Kannada, Marathi, Bengali, Gujarati, Malayalam.
 - Not an official app. Not connected to any government body, exam board or bank.
